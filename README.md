@@ -1,75 +1,19 @@
-# 👋 Hey, I'm Efe Şahin!
+# Efe Şahin
 
-<div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00D4AA&center=true&vCenter=true&width=435&lines=Student+%26+Developer;UAV+%2F+UCAV+Technologies;Cybersecurity+Researcher;Always+Learning+🚀)
+Computer engineering student. I bring electronics, embedded software, mechanical design and software together to take ideas to working prototypes, with security in mind from day one.
 
-</div>
+**[eshtech.dev](https://eshtech.dev)** · [LinkedIn](https://www.linkedin.com/in/efe-%C5%9Fahin-84188b293)
 
----
+## Now
 
-## 🎯 About Me
+- **[Seneschal](https://github.com/efesahins1035/Seneschal)**: a personal assistant that lives on your computer, notices what matters and knows its limits. [seneschal.eshtech.dev](https://seneschal.eshtech.dev)
+- **[Scout](https://github.com/efesahins1035/Scout)**: a modular network security tool in Python, with a Turkish interface.
 
-```yaml
-name: Efe Şahin
-location: Turkey 🇹🇷
-role: Student & Developer
-interests:
-  - 🛩️ UAV / UCAV Technologies
-  - 🔐 Cybersecurity (Web Security)
-  - 🤖 Automation & AI
-status: Always learning...
-```
+## Highlights
 
----
+- International UAV Competition 2026 (Teknofest): **2nd in Türkiye** in both Rotary-Wing and Free Mission categories, as one of the captains of team Kuasar İnsis.
+- Full-Stack Developer Intern at Kron (2026).
 
-## 🛠️ Tech Stack
+## Skills
 
-<div align="center">
-
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### Focus Areas
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-FF0000?style=for-the-badge&logo=hackaday&logoColor=white)
-![Drone](https://img.shields.io/badge/UAV%20/%20UCAV-000000?style=for-the-badge&logo=dji&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=efesahins1035&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=efesahins1035&theme=radical&hide_border=true" alt="GitHub Streak" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=efesahins1035&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/efe-%C5%9Fahin-84188b293)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/efesahins1035)
-
-</div>
-
----
-
-<div align="center">
-  
-  ![Visitor Count](https://komarev.com/ghpvc/?username=efesahins1035&color=00d4aa&style=flat-square&label=Profile+Views)
-  
-  *"Writing code is an art, debugging is patience."* ✨
-
-</div>
+Python · Java · C · embedded systems · electronics and mechanical design · cybersecurity and penetration testing
