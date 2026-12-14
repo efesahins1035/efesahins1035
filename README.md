@@ -12,7 +12,6 @@ Computer engineering student. I bring electronics, embedded software, mechanical
 ## Highlights
 
 - International UAV Competition 2026 (Teknofest): **2nd in Türkiye** in both Rotary-Wing and Free Mission categories, as one of the captains of team Kuasar İnsis.
-- Full-Stack Developer Intern at Kron (2026).
 
 ## Skills
 
