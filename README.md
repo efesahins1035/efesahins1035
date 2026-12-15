@@ -9,9 +9,6 @@ Computer engineering student. I bring electronics, embedded software, mechanical
 - **[Seneschal](https://github.com/efesahins1035/Seneschal)**: a personal assistant that lives on your computer, notices what matters and knows its limits. [seneschal.eshtech.dev](https://seneschal.eshtech.dev)
 - **[Scout](https://github.com/efesahins1035/Scout)**: a modular network security tool in Python, with a Turkish interface.
 
-## Highlights
-
-- International UAV Competition 2026 (Teknofest): **2nd in Türkiye** in both Rotary-Wing and Free Mission categories, as one of the captains of team Kuasar İnsis.
 
 ## Skills
 
